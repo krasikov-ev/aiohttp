@@ -1,0 +1,23 @@
+### POST
+POST http://localhost:8080/advs
+Content-Type: application/json
+
+{
+  "title": "Объяв. 5",
+  "description": "Куплю слона-2", 
+  "owner": "1"
+}
+
+### GET
+GET http://localhost:8080/advs/17
+
+### PATCH
+PATCH http://localhost:8080/advs/17
+Content-Type: application/json
+
+{
+  "title": "Новый номер"
+}
+
+### DELETE
+DELETE http://localhost:8080/advs/3
